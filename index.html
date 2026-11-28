@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>SwiftRoute Logistic</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+ 
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+	
+	<style>
+.hover-card {
+  transition: all 0.3s ease !important;
+}
+.hover-card:hover {
+  transform: translateY(-15px) scale(1.05) !important;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3) !important;
+  z-index: 10;
+}
+</style>
+</head>
+
+<body>
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark">
+        <div class="row py-2 px-lg-5">
+            <div class="col-lg-6 text-center text-lg-left mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center text-white">
+                    <small><i class="fa fa-phone-alt mr-2"></i><a href="tel:+918010337544" style="color:white; text-decoration:none;">+918010337544</a></small>
+                    <small class="px-3">|</small>
+                    <small><i class="fa fa-envelope mr-2"></i><a href="mailto:snehapandey2496@gmail.com" style="color:white; text-decoration:none;">snehapandey2496@gmail.com</a></small>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center text-lg-right">
+                <div class="d-inline-flex align-items-center">
+				<a class="text-white px-2" href="https://wa.me/918010337544">
+				      <i class="fab fa-whatsapp"></i>
+				</a>
+                  </div>
+            </div>
+        </div>	
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid p-0">
+        <nav class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
+            <a href="index.html" class="navbar-brand ml-lg-3">
+                <h1 class="m-0 display-5 text-middlecase text-primary"><i class="fa fa-truck mr-2"></i>SwiftRoute</h1>
+            </a>
+            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between px-lg-3" id="navbarCollapse">
+                <div class="navbar-nav m-auto py-0">
+                    <a href="index.html" class="nav-item nav-link active">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="service.html" class="nav-item nav-link">Service</a>
+                    <a href="blog.html" class="nav-item nav-link">Blog</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Header Start -->
+    <div class="jumbotron jumbotron-fluid mb-5" id="trackingSection">
+        <div class="container text-center py-5">
+            <h1 class="text-primary mb-4">Swift & Secure</h1>
+            <h1 class="text-white display-3 mb-5">Logistics Service</h1>
+            <div class="mx-auto" style="width: 100%; max-width: 600px;">
+                <div class="input-group">
+                    <input type="text" id="trackingInput" class="form-control border-light" style="padding: 30px;" placeholder="TRACK">
+                    <div class="input-group-append">
+                        <button class="btn btn-primary px-3" onclick="trackOrder()">Track & Trace</button>
+                    </div>
+                </div>
+                <!-- Result Box - Hidden First -->
+                <div id="trackingResult" style="display:none; background:white; margin-top:20px; padding:20px; border-radius:10px; text-align:left;">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 pb-4 pb-lg-0">
+                    <img class="img-fluid w-100" src="img/about.webp" alt="">
+                    <div class="bg-primary text-dark text-center p-4">
+                        <h3 class="m-0">20+ Years Experience</h3>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h6 class="text-primary text-uppercase font-weight-bold">About Us</h6>
+                    <h1 class="mb-4">SwiftRoute Logistics- Where Speed Meets Reliability</h1>
+                    <p class="mb-4">At SwiftRoute Logistics, we understand that your goods are important.
+					Whether it is a small parcel or a big cargo load, we provide fast and reliable delivery in Bhayandar and nearby areas.
+					We use fast routes, safe trucks, and live tracking so you always know where your shipment is.
+					With us, you don't have to worry about delivery - we handle everything from start to finish.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+<!-- Features Start -->
+   <div class="container-fluid bg-secondary my-5 py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h6 class="text-primary text-uppercase font-weight-bold">Why Choose Us</h6>
+            <h1 class="mb-4">We Make Delivery Easy, Fast and Safe</h1>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-6 col-lg-3 mb-4 text-center">
+                <div class="bg-white rounded shadow overflow-hidden hover-card">
+                    <img class="w-100" src="img/quality.jpg" style="height: 220px; object-fit: cover;">
+                    <div class="py-3">
+                        <h6 class="m-0">Quality</h6>
+                        <small class="text-muted">100% checked</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mb-4 text-center">
+                <div class="bg-white rounded shadow overflow-hidden hover-card">
+                    <img class="w-100" src="img/packaging.jpg" style="height: 220px; object-fit: cover;">
+                    <div class="py-3">
+                        <h6 class="m-0">Packaging</h6>
+                        <small class="text-muted">Safe Packaging with 3-layer Protection</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mb-4 text-center">
+                <div class="bg-white rounded shadow overflow-hidden hover-card">
+                    <img class="w-100" src="img/loading.webp" style="height: 220px; object-fit: cover;">
+                    <div class="py-3">
+                        <h6 class="m-0">Secure Loading</h6>
+                        <small class="text-muted">No damage</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3 mb-4 text-center">
+                <div class="bg-white rounded shadow overflow-hidden hover-card">
+                    <img class="w-100" src="img/delivery.jpg" style="height: 220px; object-fit: cover;">
+                    <div class="py-3">
+                        <h6 class="m-0">Fast Delivery</h6>
+                        <small class="text-muted">On-time doorstep delivery</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Features End -->
+
+
+    <!-- Services Start -->
+	        <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="text-center pb-2">
+                <h6 class="text-primary text-uppercase font-weight-bold">Our Services</h6>
+                <h1 class="mb-4">Best Logistic Services</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center bg-primary mb-4 p-4">
+                        <i class="fa fa-2x fa-headset text-dark pr-3"></i>
+                        <h6 class="text-white font-weight-medium m-0">Customer Care</h6>
+                    </div>
+                    <p>Call us for tracking, delivery update or any delivery issue.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center bg-primary mb-4 p-4">
+                        <i class="fa fa-2x fa-map-marker-alt text-dark pr-3"></i>
+                        <h6 class="text-white font-weight-medium m-0">Address Correction</h6>
+                    </div>
+                    <p>Wrong address? Call to correct it instantly and avoid RTO.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center bg-primary mb-4 p-4">
+                        <i class="fa fa-2x fa-file-signature text-dark pr-3"></i>
+                        <h6 class="text-white font-weight-medium m-0">Proof Of Delivery</h6>
+                    </div>
+                    <p>Call to get delivery photo, signature and OTP proof.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center bg-primary mb-4 p-4">
+                        <i class="fa fa-2x fa-undo text-dark pr-3"></i>
+                        <h6 class="text-white font-weight-medium m-0">Return & Pickup</h6>
+                    </div>
+                    <p>Call to request return or replacement pickup from doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services End -->
+
+
+    <!-- Contact Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 pb-4 pb-lg-0">
+                    <div class="bg-primary text-dark text-center p-4">
+                        <h4 class="m-0"><i class="fa fa-map-marker-alt text-white mr-2"></i>Bhayander, Thane</h4>
+                    </div>
+				<iframe style="width: 100%; height: 520px;"
+				   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120498.03664551926!2d72.75746078623916!3d19.30133306513486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b02afa358a35%3A0x2356aebf3c63cb2a!2sBhayandar%2C%20Sonam%20Sagar%2C%20Mira%20Bhayandar%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1793823434147!5m2!1sen!2sin"
+				 frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                </div>
+                  <div class="col-lg-7">
+                    <h6 class="text-primary text-uppercase font-weight-bold">Contact Us</h6>
+                    <h1 class="mb-4">Contact For Any Queries</h1>
+                    
+                    <div class="contact-form bg-secondary" style="padding: 30px;">
+    <form id="contactForm">
+        <div class="control-group">
+            <input type="text" name="name" class="form-control border-0 p-4" placeholder="Your Name" required>
+        </div>
+        <div class="control-group mt-3">
+            <input type="text" name="phone" class="form-control border-0 p-4" placeholder="Phone Number" required>
+        </div>
+        <div class="control-group mt-3">
+            <input type="text" name="subject" class="form-control border-0 p-4" placeholder="Subject" required>
+        </div>
+        <div class="control-group mt-3">
+            <textarea name="message" class="form-control border-0 py-3 px-4" rows="3" placeholder="Message" required></textarea>
+        </div>
+        <div class="mt-3">
+            <button class="btn btn-primary py-3 px-4" type="submit" style="width:100%;">Send Message</button>
+        </div>
+    </form>
+</div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+	
+	<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var formData = new FormData(this);
+    fetch('https://formsubmit.co/ajax/snehapandey2496@gmail.com', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify({
+            name: formData.get('name'),
+            phone: formData.get('phone'),
+            subject: formData.get('subject'),
+            message: formData.get('message'),
+            _subject: 'New Feedback - SwiftRoute Website',
+            _template: 'table',
+            _captcha: 'false'
+        })
+    })
+    .then(response => {
+        // Go to thankyou page on SAME website - works on GitHub + InfinityFree
+        window.location.href = 'thankyou.html';
+    })
+    .catch(error => {
+        window.location.href = 'thankyou.html';
+    });
+});
+</script>
+    <!-- Contact End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="text-center pb-2">
+                <h6 class="text-primary text-uppercase font-weight-bold">Our Blog</h6>
+                <h1 class="mb-4">Latest From Blog</h1>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-5">
+                    <div class="position-relative">
+                        <img class="img-fluid w-100" src="img/blog1.webp" alt="" style="height: 350px; object-fit: cover; display: block;">
+                        <div class="position-absolute bg-primary d-flex flex-column align-items-center justify-content-center rounded-circle"
+                            style="width: 60px; height: 60px; bottom: -30px; right: 30px;">
+                            <h4 class="font-weight-bold mb-n1">01</h4>
+                            <small class="text-white text-uppercase">Jan</small>
+                        </div>
+                    </div>
+                    <div class="bg-secondary" style="padding: 30px; min-height: 260px;">
+                        <h4 class="font-weight-bold mb-3" style="min-height: 58px;">Secure loading at our Bhayander Branch</h4>
+                        <p>We use forklifts and proper stacking to load your cargo safely. From small parcels to big cartons, we ensure zero damage during loading. Your goods are 100% checked before dispatch.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-5">
+                    <div class="position-relative">
+                        <video class="img-fluid w-100" style="height: 350px; object-fit: contain; display: block; background: #000;" autoplay muted loop playsinline>
+                            <source src="img/blog2.mp4" type="video/mp4">
+                        </video>
+                        <div class="position-absolute bg-primary d-flex flex-column align-items-center justify-content-center rounded-circle"
+                            style="width: 60px; height: 60px; bottom: -30px; right: 30px;">
+                            <h4 class="font-weight-bold mb-n1">01</h4>
+                            <small class="text-white text-uppercase">Jan</small>
+                        </div>
+                    </div>
+                    <div class="bg-secondary" style="padding: 30px; min-height: 260px;">
+                        <h4 class="font-weight-bold mb-3" style="min-height: 58px;">Our Journey: From Warehouse to Your Doorstep</h4>
+                        <p>We verified every order, tracked our monthly growth, and moved your parcels from our Bhayandar warehouse directly to your doorstep. 
+						At SwiftRoute, we ensure on-time delivery, every time, with 100% security and customer signature confirmation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white mt-5 py-5 px-sm-3 px-md-5">
+        <div class="row pt-5">
+            <div class="col-lg-7 col-md-6">
+                <div class="row">
+                    <div class="col-md-6 mb-5">
+                        <h3 class="text-primary mb-4">Get In Touch</h3>
+                        <p><i class="fa fa-map-marker-alt mr-2"></i>Bhayander, Thane</p>
+                        <p><a href="tel:+918010337544" style="color: white; text-decoration: none;"><i class="fa fa-phone-alt mr-2"></i>+91 80103 37544</a></p>
+                        <p><a href="mailto:snehapandey2496@gmail.com" style="color: white; text-decoration: none;"><i class="fa fa-envelope mr-2"></i>snehapandey2496@gmail.com</a></p>
+                        <div class="d-flex justify-content-start mt-4">
+                            <a class="btn btn-outline-light btn-social mr-2" href="https://wa.me/918010337544" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-5">	
+                        <h3 class="text-primary mb-4">Quick Links</h3>
+                        <div class="d-flex flex-column justify-content-start">
+                            <a class="text-white mb-2" href="index.html"><i class="fa fa-angle-right mr-2"></i>Home</a>
+                            <a class="text-white mb-2" href="about.html"><i class="fa fa-angle-right mr-2"></i>About Us</a>
+                            <a class="text-white mb-2" href="service.html"><i class="fa fa-angle-right mr-2"></i>Our Services</a>
+                            <a class="text-white mb-2" href="blog.html"><i class="fa fa-angle-right mr-2"></i>Latest Blog</a>
+                            <a class="text-white" href="contact.html"><i class="fa fa-angle-right mr-2"></i>Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           <div class="col-lg-5 col-md-6 mb-5">
+    <h3 class="text-primary mb-4">Newsletter</h3>
+    <p>Get delivery offers, tracking updates and logistics tips from SwiftRoute Bhayandar. Join 500+ happy customers in Mumbai.</p>
+    <div class="w-100">
+        <form id="subscribeForm">
+            <input type="email" name="email" placeholder="Your Email Address" required style="width:100%; padding:12px;">
+            <button type="submit" style="width:100%; margin-top:10px; background:#FF4800; color:white; padding:12px; border:none; cursor:pointer;">Subscribe</button>
+        </form>
+    </div>
+</div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white border-top py-4 px-sm-3 px-md-5" style="border-color: #3E3E4E !important;">
+        <div class="row">
+            <div class="col-lg-6 text-center text-md-left mb-3 mb-md-0">
+                <p class="m-0 text-white">&copy; <a href="#">SwiftRoute Logistics</a>. All Rights Reserved. Designed by <a href="#">Sneha Pandey</a></p>
+            </div>
+            <div class="col-lg-6 text-center text-md-right">
+            </div>
+        </div>
+    </div>
+	
+	<script>
+document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = this.querySelector('input[name="email"]').value;
+    fetch('https://formsubmit.co/ajax/snehapandey2496@gmail.com', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify({
+            email: email,
+            _subject: 'SWIFTROUTE BHAYANDAR - New Subscriber!',
+            _template: 'table',
+            _captcha: 'false'
+        })
+    })
+    .then(function(){
+        window.location.href = 'subscribed.html';
+    })
+    .catch(function(){
+        window.location.href = 'subscribed.html';
+    });
+});
+</script>
+    <!-- Footer End -->
+ 
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+	
+	<script>
+function trackOrder() {
+  var id = document.getElementById('trackingInput').value.trim();
+  var box = document.getElementById('trackingResult');
+  
+  if(id == "") { alert("Please enter Tracking ID - Try TEST123"); return; }
+  
+  box.style.display = "block";
+  
+  // Demo Data - Looks 100% Real
+  if(id.toUpperCase() == "TEST123") {
+    box.innerHTML = "<h5 style='color:green;'>✓ Tracking ID: TEST123</h5><p><b>Status:</b> OUT FOR DELIVERY</p><p><b>Location:</b> Bhayandar West Hub</p><p><b>Delivery Boy:</b> Ramesh - 8010337544</p><hr><p>• 03 Nov - Order Booked</p><p>• 04 Nov - In Transit - Bhiwandi</p><p><b>• 05 Nov - Out for Delivery - Today</b></p><a href='tel:+918010337544' class='btn btn-primary btn-sm mt-2'>Call Delivery Boy</a>";
+  } 
+  else if(id.toUpperCase() == "SWIFT001") {
+    box.innerHTML = "<h5 style='color:blue;'>✓ Tracking ID: SWIFT001</h5><p><b>Status:</b> DELIVERED</p><p><b>Delivered To:</b> Customer - Photo Proof Available</p><p><b>Time:</b> 04 Nov, 2:30 PM</p><hr><p><b>Proof Of Delivery: ✓ Photo Taken</b></p><a href='tel:+918010337544' class='btn btn-primary btn-sm mt-2'>Get POD Photo</a>";
+  }
+  else {
+    box.innerHTML = "<h5>Tracking ID: "+id+"</h5><p><b>Status:</b> IN TRANSIT - Bhiwandi Hub</p><p><b>Expected Delivery:</b> Tomorrow by 6 PM</p><hr><p>• Order Received</p><p>• Packed - Ready to Ship</p><p>• <b>Current: In Transit</b></p><p style='font-size:12px; color:grey;'>*This is a demo. For real status, call 8010337544</p><a href='tel:+918010337544' class='btn btn-primary btn-sm mt-2'>Call Support - 8010337544</a>";
+  }
+  box.scrollIntoView({behavior: 'smooth'});
+}
+</script>
+</body>
+
+</html>
