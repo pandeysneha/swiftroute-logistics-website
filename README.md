@@ -2,7 +2,8 @@
 
 Responsive logistics & courier website for a real business in Bhayandar, Mumbai.
 
-**Live Demo:** https://pandeysneha.github.io/logistic-web/
+**Live Demo:**[ https://pandeysneha.github.io/logistic-web/](https://pandeysneha.github.io/swiftroute-logistics-website/
+)
 
 ### ✨ Features
 - Contact Form — Leads sent to owner email
