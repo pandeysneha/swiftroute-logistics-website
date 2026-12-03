@@ -17,4 +17,4 @@ Responsive logistics & courier website for a real business in Bhayandar, Mumbai.
 HTML | CSS | JavaScript | Bootstrap 4
 
 ### 👩‍💻 By Sneha Pandey
-Frontend Developer — Business Websites for Small Businesses
+Freelance Web Developer — Business Websites for Small Businesses
