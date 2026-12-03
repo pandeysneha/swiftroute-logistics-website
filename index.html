@@ -37,14 +37,14 @@
         <div class="row py-2 px-lg-5">
             <div class="col-lg-6 text-center text-lg-left mb-2 mb-lg-0">
                 <div class="d-inline-flex align-items-center text-white">
-                    <small><i class="fa fa-phone-alt mr-2"></i><a href="tel:+918010337544" style="color:white; text-decoration:none;">+918010337544</a></small>
+                    <small><i class="fa fa-phone-alt mr-2"></i><a href="tel:9876543210" style="color:white; text-decoration:none;">9876543210</a></small>
                     <small class="px-3">|</small>
-                    <small><i class="fa fa-envelope mr-2"></i><a href="mailto:snehapandey2496@gmail.com" style="color:white; text-decoration:none;">snehapandey2496@gmail.com</a></small>
+                    <small><i class="fa fa-envelope mr-2"></i><a href="mailto:xyz@gmail.com" style="color:white; text-decoration:none;">xyz@gmail.com</a></small>
                 </div>
             </div>
             <div class="col-lg-6 text-center text-lg-right">
                 <div class="d-inline-flex align-items-center">
-				<a class="text-white px-2" href="https://wa.me/918010337544">
+				<a class="text-white px-2" href="https://wa.me/9876543210">
 				      <i class="fab fa-whatsapp"></i>
 				</a>
                   </div>
@@ -259,7 +259,7 @@
 document.getElementById('contactForm').addEventListener('submit', function(e){
     e.preventDefault();
     var formData = new FormData(this);
-    fetch('https://formsubmit.co/ajax/snehapandey2496@gmail.com', {
+    fetch('https://formsubmit.co/ajax/xyz@gmail.com', {
         method: 'POST',
         headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
         body: JSON.stringify({
@@ -337,10 +337,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
                     <div class="col-md-6 mb-5">
                         <h3 class="text-primary mb-4">Get In Touch</h3>
                         <p><i class="fa fa-map-marker-alt mr-2"></i>Bhayander, Thane</p>
-                        <p><a href="tel:+918010337544" style="color: white; text-decoration: none;"><i class="fa fa-phone-alt mr-2"></i>+91 80103 37544</a></p>
-                        <p><a href="mailto:snehapandey2496@gmail.com" style="color: white; text-decoration: none;"><i class="fa fa-envelope mr-2"></i>snehapandey2496@gmail.com</a></p>
+                        <p><a href="tel:9876543210" style="color: white; text-decoration: none;"><i class="fa fa-phone-alt mr-2"></i>9876543210</a></p>
+                        <p><a href="mailto:xyz@gmail.com" style="color: white; text-decoration: none;"><i class="fa fa-envelope mr-2"></i>xyz@gmail.com</a></p>
                         <div class="d-flex justify-content-start mt-4">
-                            <a class="btn btn-outline-light btn-social mr-2" href="https://wa.me/918010337544" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a class="btn btn-outline-light btn-social mr-2" href="https://wa.me/9876543210" target="_blank"><i class="fab fa-whatsapp"></i></a>
                         </div>
                     </div>
                     <div class="col-md-6 mb-5">	
@@ -381,7 +381,7 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
 document.getElementById('subscribeForm').addEventListener('submit', function(e){
     e.preventDefault();
     var email = this.querySelector('input[name="email"]').value;
-    fetch('https://formsubmit.co/ajax/snehapandey2496@gmail.com', {
+    fetch('https://formsubmit.co/ajax/xyz@gmail.com', {
         method: 'POST',
         headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
         body: JSON.stringify({
@@ -425,13 +425,13 @@ function trackOrder() {
   
   // Demo Data - Looks 100% Real
   if(id.toUpperCase() == "TEST123") {
-    box.innerHTML = "<h5 style='color:green;'>✓ Tracking ID: TEST123</h5><p><b>Status:</b> OUT FOR DELIVERY</p><p><b>Location:</b> Bhayandar West Hub</p><p><b>Delivery Boy:</b> Ramesh - 8010337544</p><hr><p>• 03 Nov - Order Booked</p><p>• 04 Nov - In Transit - Bhiwandi</p><p><b>• 05 Nov - Out for Delivery - Today</b></p><a href='tel:+918010337544' class='btn btn-primary btn-sm mt-2'>Call Delivery Boy</a>";
+    box.innerHTML = "<h5 style='color:green;'>✓ Tracking ID: TEST123</h5><p><b>Status:</b> OUT FOR DELIVERY</p><p><b>Location:</b> Bhayandar West Hub</p><p><b>Delivery Boy:</b> Ramesh - 8010337544</p><hr><p>• 03 Nov - Order Booked</p><p>• 04 Nov - In Transit - Bhiwandi</p><p><b>• 05 Nov - Out for Delivery - Today</b></p><a href='tel:9876543210' class='btn btn-primary btn-sm mt-2'>Call Delivery Boy</a>";
   } 
   else if(id.toUpperCase() == "SWIFT001") {
-    box.innerHTML = "<h5 style='color:blue;'>✓ Tracking ID: SWIFT001</h5><p><b>Status:</b> DELIVERED</p><p><b>Delivered To:</b> Customer - Photo Proof Available</p><p><b>Time:</b> 04 Nov, 2:30 PM</p><hr><p><b>Proof Of Delivery: ✓ Photo Taken</b></p><a href='tel:+918010337544' class='btn btn-primary btn-sm mt-2'>Get POD Photo</a>";
+    box.innerHTML = "<h5 style='color:blue;'>✓ Tracking ID: SWIFT001</h5><p><b>Status:</b> DELIVERED</p><p><b>Delivered To:</b> Customer - Photo Proof Available</p><p><b>Time:</b> 04 Nov, 2:30 PM</p><hr><p><b>Proof Of Delivery: ✓ Photo Taken</b></p><a href='tel:9876543210' class='btn btn-primary btn-sm mt-2'>Get POD Photo</a>";
   }
   else {
-    box.innerHTML = "<h5>Tracking ID: "+id+"</h5><p><b>Status:</b> IN TRANSIT - Bhiwandi Hub</p><p><b>Expected Delivery:</b> Tomorrow by 6 PM</p><hr><p>• Order Received</p><p>• Packed - Ready to Ship</p><p>• <b>Current: In Transit</b></p><p style='font-size:12px; color:grey;'>*This is a demo. For real status, call 8010337544</p><a href='tel:+918010337544' class='btn btn-primary btn-sm mt-2'>Call Support - 8010337544</a>";
+    box.innerHTML = "<h5>Tracking ID: "+id+"</h5><p><b>Status:</b> IN TRANSIT - Bhiwandi Hub</p><p><b>Expected Delivery:</b> Tomorrow by 6 PM</p><hr><p>• Order Received</p><p>• Packed - Ready to Ship</p><p>• <b>Current: In Transit</b></p><p style='font-size:12px; color:grey;'>*This is a demo. For real status, call 9876543210</p><a href='tel:9876543210' class='btn btn-primary btn-sm mt-2'>Call Support - 8010337544</a>";
   }
   box.scrollIntoView({behavior: 'smooth'});
 }
